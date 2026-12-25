@@ -8,7 +8,7 @@
       <video:description>10ft・12ft・20ft・40ft・JR貨物12ftコンテナの外観と価格目安を実物写真の動画で分かりやすく比較します。確認済みのJR貨物12ft（19D系）の正確な外寸・内寸も掲載。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/size-compare.mp4</video:content_loc>
       <video:duration>33</video:duration>
-      <video:publication_date>2026-12-25T15:00:00+09:00</video:publication_date>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -19,7 +19,7 @@
       <video:description>新品20ftコンテナの外観・観音扉・内部の様子と、中古20ftコンテナ（グレー塗装済み）を実物写真の動画で確認できます。価格目安も掲載。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/size-20ft.mp4</video:content_loc>
       <video:duration>27</video:duration>
-      <video:publication_date>2026-12-25T15:00:00+09:00</video:publication_date>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -30,7 +30,7 @@
       <video:description>JR貨物12フィートコンテナ（標準・19D系）の外観・内部と、確認済みの正確な外寸（3,715×2,450×2,500mm）・内寸（3,647×2,275×2,252mm）を動画で解説します。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/jr12ft.mp4</video:content_loc>
       <video:duration>28</video:duration>
-      <video:publication_date>2026-12-25T15:00:00+09:00</video:publication_date>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -41,7 +41,7 @@
       <video:description>シャッター付きコンテナ（新品20ft・中古20ft・フルシャッター）と標準の観音扉コンテナの違いを実物写真の動画で比較します。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/door-shutter.mp4</video:content_loc>
       <video:duration>27</video:duration>
-      <video:publication_date>2026-12-25T15:00:00+09:00</video:publication_date>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -52,7 +52,7 @@
       <video:description>2ドア・3ドア・4ドア・フルサイドオープン（側面全面開放）コンテナの実物写真と使い勝手を動画で分かりやすく紹介します。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/door-side.mp4</video:content_loc>
       <video:duration>27</video:duration>
-      <video:publication_date>2026-12-25T15:00:00+09:00</video:publication_date>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
     </video:video>
   </url>
   <url>
@@ -63,7 +63,183 @@
       <video:description>新品20ftコンテナの実物カラー（グレー・ブルー・ホワイト・グリーン・ブラウン・ワインレッドなど）を動画で一気に見比べられます。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/color-catalog.mp4</video:content_loc>
       <video:duration>24</video:duration>
-      <video:publication_date>2026-12-25T15:00:00+09:00</video:publication_date>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/size/10ft/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/size-10ft.jpg</video:thumbnail_loc>
+      <video:title>動画で見る10フィートコンテナの外観と内部</video:title>
+      <video:description>新品10フィートコンテナの外観、扉を開けた状態、内部を実物写真の動画で紹介します。新品10ftは¥420,000〜、中古10ftは¥270,000〜（いずれも税別）です。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/size-10ft.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/size/12ft/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/size-12ft.jpg</video:thumbnail_loc>
+      <video:title>動画で見る12フィートコンテナの外観</video:title>
+      <video:description>新品12フィートコンテナの外観と、扉を開けた状態、JR貨物12ftの外観を実物写真の動画で紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/size-12ft.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/size/40ft/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/size-40ft.jpg</video:thumbnail_loc>
+      <video:title>動画で見る40フィートコンテナの外観と内部</video:title>
+      <video:description>新品40フィートコンテナの外観と内部、中古40フィートコンテナ（グレー塗装済み）の外観と内部を実物写真の動画で紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/size-40ft.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/size/high-cube/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/high-cube.jpg</video:thumbnail_loc>
+      <video:title>動画で見るハイキューブコンテナの外観</video:title>
+      <video:description>20ftと40ftのハイキューブコンテナの外観と内部を、実物写真の動画で紹介します。高さの数値は掲載していません。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/high-cube.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/size/jis-kaijo/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/jis-kaijo.jpg</video:thumbnail_loc>
+      <video:title>動画で見るJISコンテナと海上コンテナの外観</video:title>
+      <video:description>JISコンテナと海上コンテナの外観を、実物写真の動画で並べて紹介します。仕様の詳細は販売サイトへ案内します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/jis-kaijo.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/used/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/used-overview.jpg</video:thumbnail_loc>
+      <video:title>動画で見る中古コンテナの外観と内部</video:title>
+      <video:description>中古20ftと中古40ftの外観と内部、中古20ftシャッター付きを実物写真の動画で紹介します。中古コンテナはグレー塗装済みです。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/used-overview.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/used/rust/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/used-rust.jpg</video:thumbnail_loc>
+      <video:title>動画で見る中古コンテナのサビの見方</video:title>
+      <video:description>中古コンテナの扉や側面の塗装の状態を、実物写真の動画で紹介します。中古コンテナはグレー塗装済みです。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/used-rust.mp4</video:content_loc>
+      <video:duration>22</video:duration>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/used/door/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/used-door.jpg</video:thumbnail_loc>
+      <video:title>動画で見るコンテナの扉とロックバー</video:title>
+      <video:description>新品と中古の観音扉、ロックバー、扉を開けた状態を実物写真の動画で紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/used-door.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/used/floor/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/used-floor.jpg</video:thumbnail_loc>
+      <video:title>動画で見るコンテナの床の見方</video:title>
+      <video:description>中古20ft、中古40ft、新品20ft、冷凍機なしリーファーの床を、実物写真の動画で紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/used-floor.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/used/rain-leak/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/used-rain-leak.jpg</video:thumbnail_loc>
+      <video:title>動画で見る雨漏りの確認ポイント</video:title>
+      <video:description>コンテナの天井と屋根を、実物写真の動画で紹介します。写真だけで雨漏りの有無を断定するものではありません。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/used-rain-leak.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/new/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/new-overview.jpg</video:thumbnail_loc>
+      <video:title>動画で見る新品コンテナの外観</video:title>
+      <video:description>新品20ftの外観と内部、新品10ftと新品12ftの外観を、実物写真の動画で紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/new-overview.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/type/reefer/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/reefer.jpg</video:thumbnail_loc>
+      <video:title>動画で見るリーファーコンテナ（冷凍機なし）</video:title>
+      <video:description>冷凍機なしのリーファーコンテナの外観と内部を、実物写真の動画で紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/reefer.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/type/opentop/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/opentop.jpg</video:thumbnail_loc>
+      <video:title>動画で見るオープントップコンテナ</video:title>
+      <video:description>新品20ftオープントップコンテナの屋根側、内部から見上げた屋根側、側面を実物写真の動画で紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/opentop.mp4</video:content_loc>
+      <video:duration>22</video:duration>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/inside/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/inside.jpg</video:thumbnail_loc>
+      <video:title>動画で見るコンテナの内部</video:title>
+      <video:description>10ft、JR貨物12ft、新品20ft、新品40ft、40ftハイキューブの内部を、実物写真の動画で紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/inside.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/shutter-jr/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/shutter-jr.jpg</video:thumbnail_loc>
+      <video:title>動画で見るシャッター付き12フィートコンテナ</video:title>
+      <video:description>シャッター付き12ftコンテナの外観、シャッターを開けた状態、閉めた状態、内部を実物写真の動画で紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/shutter-jr.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/house/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/house.jpg</video:thumbnail_loc>
+      <video:title>動画で見るコンテナハウスの外観と室内</video:title>
+      <video:description>内外装済みのJR貨物コンテナの外観と、コンテナハウスの室内を、実物写真の動画で紹介します。詳細は ats-japan.com へ案内します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/house.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
