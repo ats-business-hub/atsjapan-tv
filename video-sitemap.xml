@@ -297,4 +297,59 @@
       <video:publication_date>2026-12-26T12:00:00+09:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://atsjapan-tv.com/install/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/install-check.jpg</video:thumbnail_loc>
+      <video:title>動画で見るコンテナの設置場所の確認ポイント</video:title>
+      <video:description>コンテナをお届けする前に、設置場所について確認しておきたいことを実物写真の動画で紹介します。トラックを横付けできない場合のクレーン車や、運賃・40ftの配送についても掲載しています。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/install-check.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2026-12-26T12:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/door/shutter-price/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/shutter-price.jpg</video:thumbnail_loc>
+      <video:title>動画で見るシャッター付きコンテナの価格比較（新品・中古）</video:title>
+      <video:description>新品20ftシャッター付きと中古20ftシャッター付きの外観を、実物写真の動画で並べて紹介します。観音扉の20ftを含めた価格目安（税別）も掲載しています。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/shutter-price.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2026-12-26T12:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/visit/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/visit-yard.jpg</video:thumbnail_loc>
+      <video:title>動画で見るコンテナの見学について（弥富ヤード）</video:title>
+      <video:description>愛知県（名古屋市外）の弥富ヤードでのコンテナの見学について、実物写真の動画で紹介します。事前にご連絡のうえ、ご見学いただけます。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/visit-yard.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+      <video:publication_date>2026-12-26T12:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/size/20ft-40ft/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/size-20ft-40ft.jpg</video:thumbnail_loc>
+      <video:title>動画で見る20フィートと40フィートの使い分け</video:title>
+      <video:description>新品と中古の20ft・40ftの外観と、中古40ftの内部を実物写真の動画で並べて紹介します。20ft・40ftの価格目安（税別）も掲載しています。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/size-20ft-40ft.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2026-12-26T12:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/price/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/price-list.jpg</video:thumbnail_loc>
+      <video:title>動画で見るコンテナの価格目安一覧（新品・中古）</video:title>
+      <video:description>新品・中古コンテナの価格目安（税別）を、実物写真の動画で一覧にまとめて紹介します。内外装済み12ft JR、クレーン、20ftハウスの価格目安も掲載しています。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/price-list.mp4</video:content_loc>
+      <video:duration>25</video:duration>
+      <video:publication_date>2026-12-26T12:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
