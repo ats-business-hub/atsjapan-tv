@@ -1584,4 +1584,15 @@
       <video:publication_date>2026-12-29T22:49:24+09:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://atsjapan-tv.com/interior-finishes/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/interior-finishes.jpg</video:thumbnail_loc>
+      <video:title>動画で見るコンテナハウスの内装仕上げの選び方</video:title>
+      <video:description>コンテナハウスの内装仕上げの選び方を動画で解説します。合板、フロアタイル、クロス、しっくいなど、ATS,Japanの施工事例をもとに、断熱から仕上げまでの考え方を紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/interior-finishes.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-12-29T23:01:27+09:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
