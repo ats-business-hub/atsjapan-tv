@@ -1518,4 +1518,37 @@
       <video:publication_date>2026-12-29T22:30:43+09:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://atsjapan-tv.com/sea-delivery/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/sea-delivery.jpg</video:thumbnail_loc>
+      <video:title>動画で見る北海道・沖縄へのコンテナの船便配送</video:title>
+      <video:description>北海道・沖縄へのコンテナの船便配送を動画で解説します。苫小牧または那覇までの船便は¥100,000〜（税別）で、港から先の陸送や離島への配送は個別にお見積りします。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/sea-delivery.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-12-29T22:40:14+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/rental-lease/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/rental-lease.jpg</video:thumbnail_loc>
+      <video:title>動画で見るコンテナのレンタル・リース</video:title>
+      <video:description>ATS,Japanのコンテナのレンタル・リースを動画で解説します。最低利用期間は半年（6か月）で、10ft〜20ftは1日あたり¥750〜（税別）です。終了後は再レンタルか買い取りかをご相談いただけます。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/rental-lease.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-29T22:40:14+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/own-container-customization/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/own-container-customization.jpg</video:thumbnail_loc>
+      <video:title>動画で見るお客様が所有するコンテナの持ち込み加工・出張加工</video:title>
+      <video:description>お客様が所有するコンテナの加工を動画で解説します。ATS,Japanでは持ち込み加工と出張加工を受け付けており、シャッターや窓の取り付け、電気工事などに対応しています。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/own-container-customization.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-12-29T22:40:14+09:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
