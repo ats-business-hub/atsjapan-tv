@@ -1551,4 +1551,37 @@
       <video:publication_date>2026-12-29T22:40:14+09:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://atsjapan-tv.com/construction-scope/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/construction-scope.jpg</video:thumbnail_loc>
+      <video:title>動画で見るATS,Japanに依頼するコンテナの工事範囲</video:title>
+      <video:description>コンテナの工事範囲の選び方を動画で解説します。ATS,Japanに一式を依頼する方法、開口加工と設置までを依頼する方法、コンテナ本体だけを提供する方法を紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/construction-scope.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-29T22:49:24+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/original-painting/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/original-painting.jpg</video:thumbnail_loc>
+      <video:title>動画で見るコンテナのオリジナル塗装とサイズ別の参考価格</video:title>
+      <video:description>コンテナのオリジナル塗装を動画で解説します。参考価格は10ft ¥50,000〜、12ft ¥55,000〜、20ft ¥65,000〜、40ft ¥120,000〜（すべて税別）です。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/original-painting.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-12-29T22:49:24+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/customization-priorities/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/customization-priorities.jpg</video:thumbnail_loc>
+      <video:title>動画で見る用途と予算に合わせたコンテナ加工の優先順位</video:title>
+      <video:description>コンテナ加工の優先順位の決め方を動画で解説します。用途ごとに必要な開口や設備を整理し、必須の加工、あると便利な加工、将来追加するかもしれない設備に分けて検討します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/customization-priorities.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-29T22:49:24+09:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
