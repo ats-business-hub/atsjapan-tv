@@ -1452,4 +1452,37 @@
       <video:publication_date>2026-12-29T22:13:39+09:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://atsjapan-tv.com/use/education-demo/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/education-demo.jpg</video:thumbnail_loc>
+      <video:title>動画で見る教育・実演用の設備を収めるコンテナ</video:title>
+      <video:description>教育・実演用の設備を収めるコンテナを動画で紹介します。半導体プロセスの教育用に、新品20ft海上コンテナをトレーラーシャーシに載せ、実演用の大きなガラス扉やOAフロアを設けた事例です。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/education-demo.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2026-12-29T22:21:04+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/use/u-shaped/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/u-shaped.jpg</video:thumbnail_loc>
+      <video:title>動画で見るコの字型に連結するコンテナハウス</video:title>
+      <video:description>コの字型に連結するコンテナハウスを動画で紹介します。愛知県春日井市で、中古40ftハイキューブコンテナ3本をコの字型に連結し、開放感とプライバシーを両立させた美容室の事例です。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/u-shaped.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2026-12-29T22:21:04+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/use/hamburger-shop/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/hamburger-shop.jpg</video:thumbnail_loc>
+      <video:title>動画で見るハンバーガー店に使うコンテナハウス</video:title>
+      <video:description>ハンバーガー店に使うコンテナハウスを動画で紹介します。愛知県津島市で、連結しない中古コンテナ3本を注文窓口、飲食スペース、トイレに分けて使った事例です。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/hamburger-shop.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+      <video:publication_date>2026-12-29T22:21:04+09:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
