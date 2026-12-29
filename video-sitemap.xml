@@ -1485,4 +1485,37 @@
       <video:publication_date>2026-12-29T22:21:04+09:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://atsjapan-tv.com/pre-shipping-check/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/pre-shipping-check.jpg</video:thumbnail_loc>
+      <video:title>動画で見るATS,Japanが出荷前に行うコンテナの点検と整備</video:title>
+      <video:description>ATS,Japanが出荷前に行う、雨漏りや雨水の浸入の確認を動画で解説します。お渡しする中古コンテナはグレー塗装済み・雨漏りチェック済みで、観音扉は整備済みです。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/pre-shipping-check.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-29T22:30:43+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/delivery-method/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/delivery-method.jpg</video:thumbnail_loc>
+      <video:title>動画で見る設置場所の条件で決まるコンテナの配送方法</video:title>
+      <video:description>ユニック車でコンテナを配送できる条件を動画で解説します。この条件を満たさない場合は、4トントラックの平ボディで運び、クレーン（¥68,000〜・税別）で荷下ろしします。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/delivery-method.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-12-29T22:30:43+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/custom-house-process/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/custom-house-process.jpg</video:thumbnail_loc>
+      <video:title>動画で見るオーダーコンテナハウスの設計から製作・納品まで</video:title>
+      <video:description>ATS,Japanのオーダーコンテナハウスの製作工程を動画で解説します。ご相談、現地調査、お見積り、ご契約、CAD図面、加工・電気配線、現地での据え付けと立ち合い検査までの流れです。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/custom-house-process.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-12-29T22:30:43+09:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
