@@ -5,7 +5,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/size-compare.jpg</video:thumbnail_loc>
       <video:title>動画で見るコンテナのサイズの違い</video:title>
-      <video:description>10ft・12ft・20ft・40ft・JR貨物12ftコンテナの外観と価格目安を実物写真の動画で分かりやすく比較します。確認済みのJR貨物12ft（19D系）の正確な外寸・内寸も掲載。</video:description>
+      <video:description>10ft・12ft・20ft・40ft・JR貨物12ftコンテナの外観と価格目安を実物写真の動画で分かりやすく比較します。JR貨物12ft（19D系）の外寸・内寸も掲載しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/size-compare.mp4</video:content_loc>
       <video:duration>33</video:duration>
       <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
@@ -27,7 +27,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/jr12ft.jpg</video:thumbnail_loc>
       <video:title>動画で見るJR貨物12フィートコンテナ（19D系）の寸法と外観</video:title>
-      <video:description>JR貨物12フィートコンテナ（標準・19D系）の外観・内部と、確認済みの正確な外寸（3,715×2,450×2,500mm）・内寸（3,647×2,275×2,252mm）を動画で解説します。</video:description>
+      <video:description>JR貨物12フィートコンテナ（標準・19D系）の外観・内部と、外寸（3,715×2,450×2,500mm）・内寸（3,647×2,275×2,252mm）を動画で解説します。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/jr12ft.mp4</video:content_loc>
       <video:duration>28</video:duration>
       <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
@@ -60,7 +60,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/color-catalog.jpg</video:thumbnail_loc>
       <video:title>動画で見る新品コンテナの色の種類</video:title>
-      <video:description>新品20ftコンテナの実物カラー（グレー・ブルー・ホワイト・グリーン・ブラウン・ワインレッドなど）を動画で一気に見比べられます。</video:description>
+      <video:description>新品20ftコンテナの実際の色（グレー・ブルー・ホワイト・グリーン・ブラウン・ワインレッドなど）を、動画でまとめて見比べられます。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/color-catalog.mp4</video:content_loc>
       <video:duration>24</video:duration>
       <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
@@ -115,7 +115,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/jis-kaijo.jpg</video:thumbnail_loc>
       <video:title>動画で見るJISコンテナと海上コンテナの外観</video:title>
-      <video:description>JISコンテナと海上コンテナの外観を、実物写真の動画で並べて紹介します。仕様の詳細は販売サイトへ案内します。</video:description>
+      <video:description>JISコンテナと海上コンテナの外観を、実物写真の動画で並べて紹介します。仕様の詳細は販売サイトでご案内しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/jis-kaijo.mp4</video:content_loc>
       <video:duration>26</video:duration>
       <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
@@ -170,7 +170,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/used-rain-leak.jpg</video:thumbnail_loc>
       <video:title>動画で見る雨漏りの確認ポイント</video:title>
-      <video:description>コンテナの天井と屋根を、実物写真の動画で紹介します。写真だけで雨漏りの有無を断定するものではありません。</video:description>
+      <video:description>コンテナの天井と屋根を、実物写真の動画で紹介します。写真だけで雨漏りの有無を断定することはできません。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/used-rain-leak.mp4</video:content_loc>
       <video:duration>26</video:duration>
       <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
@@ -236,7 +236,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/house.jpg</video:thumbnail_loc>
       <video:title>動画で見るコンテナハウスの外観と室内</video:title>
-      <video:description>内外装済みのJR貨物コンテナの外観と、コンテナハウスの室内を、実物写真の動画で紹介します。詳細は ats-japan.com へ案内します。</video:description>
+      <video:description>内外装済みのJR貨物コンテナの外観と、コンテナハウスの室内を、実物写真の動画で紹介します。詳細は ats-japan.com でご案内しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/house.mp4</video:content_loc>
       <video:duration>27</video:duration>
       <video:publication_date>2026-12-25T15:30:00+09:00</video:publication_date>
@@ -346,7 +346,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/price-list.jpg</video:thumbnail_loc>
       <video:title>動画で見るコンテナの価格目安一覧（新品・中古）</video:title>
-      <video:description>新品・中古コンテナの価格目安（税別）を、実物写真の動画で一覧にまとめて紹介します。内外装済み12ft JR、クレーン、20ftハウスの価格目安も掲載しています。</video:description>
+      <video:description>新品・中古コンテナの価格目安（税別）を、実物写真の動画で一覧にまとめて紹介します。内外装済みのJR貨物12ft、クレーン、20ftハウスの価格目安も掲載しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/price-list.mp4</video:content_loc>
       <video:duration>25</video:duration>
       <video:publication_date>2026-12-26T12:00:00+09:00</video:publication_date>
@@ -412,7 +412,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/transport.jpg</video:thumbnail_loc>
       <video:title>動画で見るコンテナの運搬方法</video:title>
-      <video:description>コンテナの運搬方法を、実物写真の動画で紹介します。20ftは4tまたは7tのユニック（クレーン付きのトラック）、40ftは10t平ボディまたはトレーラーで運び、40ftの設置にはクレーンが必要です。運搬の前に確認することも掲載しています。</video:description>
+      <video:description>コンテナの運搬方法を、実物写真の動画で紹介します。20ftコンテナは4tまたは7tのユニック（クレーン付きのトラック）、40ftコンテナは10t平ボディまたはトレーラーで運びます。40ftの設置にはクレーンが必要です。運搬の前に確認することも掲載しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/transport.mp4</video:content_loc>
       <video:duration>26</video:duration>
       <video:publication_date>2026-12-26T13:30:00+09:00</video:publication_date>
@@ -467,7 +467,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/maintenance.jpg</video:thumbnail_loc>
       <video:title>動画で見るコンテナの塗装とサビ対策</video:title>
-      <video:description>コンテナの塗装とサビ対策を、実物写真の動画で紹介します。サビ対策の基本は、塗装の傷を早めに補修すること、水をためない置き方にすること、定期的に点検することの3つです。点検しておきたいところも掲載しています。</video:description>
+      <video:description>コンテナの塗装とサビ対策を、実物写真の動画で紹介します。サビ対策の基本は、塗装の傷を早めに補修すること、水がたまらない場所に置くこと、定期的に点検することの3つです。点検しておきたいところも掲載しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/maintenance.mp4</video:content_loc>
       <video:duration>27</video:duration>
       <video:publication_date>2026-12-27T13:40:00+09:00</video:publication_date>
@@ -477,7 +477,7 @@
     <loc>https://atsjapan-tv.com/foundation/</loc>
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/foundation.jpg</video:thumbnail_loc>
-      <video:title>動画で見るコンテナの設置の基礎</video:title>
+      <video:title>動画で見るコンテナの設置場所と基礎</video:title>
       <video:description>コンテナを置く地面の条件と、基礎の考え方を、実物写真の動画で紹介します。地面が水平で固いか、水がたまりやすくないかを確認します。基礎の要否や方法は設置場所ごとに異なるため、ご相談ください。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/foundation.mp4</video:content_loc>
       <video:duration>26</video:duration>
@@ -489,7 +489,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/office.jpg</video:thumbnail_loc>
       <video:title>動画で見る事務所として使うコンテナ</video:title>
-      <video:description>事務所として使うコンテナの使いみちと、事前に確認しておきたいことを、実物写真の動画で紹介します。事務所など人が使う建物にする場合は、建築確認が必要になることがあります。20ft・40ftの価格目安（税別）も掲載しています。</video:description>
+      <video:description>コンテナを事務所として使う方法と、事前に確認しておきたいことを、実物写真の動画で紹介します。事務所など人が使う建物にする場合は、建築確認が必要になることがあります。20ft・40ftの価格目安（税別）も掲載しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/office.mp4</video:content_loc>
       <video:duration>26</video:duration>
       <video:publication_date>2026-12-27T13:40:00+09:00</video:publication_date>
@@ -500,7 +500,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/size-choose.jpg</video:thumbnail_loc>
       <video:title>動画で見るコンテナのサイズの選び方</video:title>
-      <video:description>コンテナのサイズの選び方を、実物写真の動画で紹介します。選ぶ順番は、用途、サイズ、新品か中古か、扉の形の順です。10ft・12ft・20ft・40ftの使い分けと、サイズ別の本体価格目安（税別）を掲載しています。</video:description>
+      <video:description>コンテナのサイズの選び方を、実物写真の動画で紹介します。用途、サイズ、新品か中古か、扉の形の順に選びます。10ft・12ft・20ft・40ftの使い分けと、サイズ別の本体価格目安（税別）を掲載しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/size-choose.mp4</video:content_loc>
       <video:duration>26</video:duration>
       <video:publication_date>2026-12-27T13:40:00+09:00</video:publication_date>
@@ -588,7 +588,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/multiple-units.jpg</video:thumbnail_loc>
       <video:title>動画で見るコンテナを複数本まとめて買うとき</video:title>
-      <video:description>コンテナを複数本まとめて買うときのポイントを、実物写真の動画で紹介します。コンテナは複数本まとめて購入できます。複数本を置く場合は、本体の外寸に加えて、扉を開ける余裕、搬入経路、上空を合わせて確認します。</video:description>
+      <video:description>コンテナを複数本まとめて買うときのポイントを、実物写真の動画で紹介します。コンテナは複数本まとめて購入できます。複数本を置く場合は、本体の外寸に加えて、扉を開ける余裕があるか、搬入経路や上空の障害物も確認します。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/multiple-units.mp4</video:content_loc>
       <video:duration>27</video:duration>
       <video:publication_date>2026-12-29T11:10:00+09:00</video:publication_date>
@@ -599,7 +599,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/snow-delivery.jpg</video:thumbnail_loc>
       <video:title>動画で見る雪の時期のコンテナ配送</video:title>
-      <video:description>雪の時期のコンテナ配送を、実物写真の動画で紹介します。積雪や凍結のある時期は、搬入日の調整が必要になることがあります。降雪や凍結のある地域は、地面の状態と搬入時期をご相談ください。雪の地域で設置場所を確認するポイントも掲載しています。</video:description>
+      <video:description>雪の時期のコンテナ配送を、実物写真の動画で紹介します。積雪や凍結のある時期は、搬入日の調整が必要になることがあります。降雪や凍結のある地域については、地面の状態と搬入時期をご相談ください。雪の多い地域で設置場所を確認するポイントも掲載しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/snow-delivery.mp4</video:content_loc>
       <video:duration>26</video:duration>
       <video:publication_date>2026-12-29T11:10:00+09:00</video:publication_date>
@@ -632,7 +632,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/buyback.jpg</video:thumbnail_loc>
       <video:title>動画で見るコンテナの買取</video:title>
-      <video:description>ATS,Japanによる中古コンテナなどの買取を、実物写真の動画で紹介します。お客様がご利用されていない中古コンテナやプレハブ、アルミトラック箱、重機などは、お見積りのうえ買い取っています。買い取り品目の例と、ご相談の窓口も掲載しています。</video:description>
+      <video:description>ATS,Japanによる中古コンテナなどの買取を、実物写真の動画で紹介します。使わなくなった中古コンテナやプレハブ、トラックのアルミ箱、重機などは、お見積りのうえ買い取っています。買い取り品目の例と、ご相談の窓口も掲載しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/buyback.mp4</video:content_loc>
       <video:duration>27</video:duration>
       <video:publication_date>2026-12-29T15:22:00+09:00</video:publication_date>
@@ -720,7 +720,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/wood-deck.jpg</video:thumbnail_loc>
       <video:title>動画で見るウッドデッキ付きコンテナハウス</video:title>
-      <video:description>ウッドデッキを併設したコンテナハウスを、実物写真の動画で紹介します。ATS,Japanが岐阜県に設置した、新品の20フィートコンテナ7本を組み合わせ、屋根付きのウッドデッキを併設した平屋の住宅の事例を掲載しています。</video:description>
+      <video:description>ウッドデッキを併設したコンテナハウスを、実物写真の動画で紹介します。ATS,Japanが岐阜県に、新品の20フィートコンテナ7本を組み合わせて設置した、屋根付きのウッドデッキを併設した平屋の住宅の事例を掲載しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/wood-deck.mp4</video:content_loc>
       <video:duration>27</video:duration>
       <video:publication_date>2026-12-29T15:36:00+09:00</video:publication_date>
@@ -775,7 +775,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/drying-room.jpg</video:thumbnail_loc>
       <video:title>動画で見る乾燥室に使うコンテナ</video:title>
-      <video:description>乾燥室に使うコンテナを、実物写真の動画で紹介します。ATS,Japanが長野県白馬村の宿泊施設に設置した、スキー・スノーボード用品の乾燥室とスタッフルームのコンテナ3本の事例を掲載しています。</video:description>
+      <video:description>乾燥室に使うコンテナを、実物写真の動画で紹介します。ATS,Japanが長野県白馬村の宿泊施設に設置した、スキー・スノーボード用品の乾燥室とスタッフルームにコンテナ3本を使った事例を掲載しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/drying-room.mp4</video:content_loc>
       <video:duration>27</video:duration>
       <video:publication_date>2026-12-29T15:41:00+09:00</video:publication_date>
@@ -786,7 +786,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/what-is-container.jpg</video:thumbnail_loc>
       <video:title>動画で見るコンテナとは（種類と違い）</video:title>
-      <video:description>コンテナとは何かを、実物写真の動画で紹介します。貨物を運ぶ海上コンテナ、鉄道貨物用の鉄道コンテナ、家庭などで使う収納コンテナボックスの違いと、それぞれの使い方を掲載しています。</video:description>
+      <video:description>コンテナとは何かを、実物写真の動画で紹介します。貨物を運ぶ海上コンテナ、鉄道で貨物を運ぶ鉄道コンテナ、家庭などで使う収納コンテナボックスの違いと、それぞれの使い方を掲載しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/what-is-container.mp4</video:content_loc>
       <video:duration>27</video:duration>
       <video:publication_date>2026-12-29T15:41:00+09:00</video:publication_date>
@@ -808,7 +808,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/cut-container.jpg</video:thumbnail_loc>
       <video:title>動画で見るコンテナを短くカットする加工</video:title>
-      <video:description>コンテナを短くカットする加工を、実物写真の動画で紹介します。ATS,Japanが、20ftコンテナを長さ5,000mmにカットして庭に設置した趣味部屋と、2mにカットしてつくった器具保管用の小型保管庫の事例を掲載しています。</video:description>
+      <video:description>コンテナを短くカットする加工を、実物写真の動画で紹介します。20ftコンテナを長さ5,000mmにカットして庭に設置した趣味部屋と、2mにカットしてつくった器具保管用の小型保管庫という、ATS,Japanの施工事例を掲載しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/cut-container.mp4</video:content_loc>
       <video:duration>27</video:duration>
       <video:publication_date>2026-12-29T15:53:00+09:00</video:publication_date>
@@ -863,7 +863,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/nail-salon.jpg</video:thumbnail_loc>
       <video:title>動画で見る自宅敷地のネイルサロンに使うコンテナ</video:title>
-      <video:description>自宅敷地のネイルサロンに使うコンテナを動画で紹介します。長野市で中古12ftコンテナを使ったサロンと、松本市で所有していた20ftの倉庫をサロンに改修したATS,Japanの事例を掲載しています。</video:description>
+      <video:description>自宅敷地のネイルサロンに使うコンテナを動画で紹介します。長野市で中古12ftコンテナを使ったサロンと、松本市で所有していた20ftコンテナの倉庫をサロンに改修したATS,Japanの事例を掲載しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/nail-salon.mp4</video:content_loc>
       <video:duration>27</video:duration>
       <video:publication_date>2026-12-29T16:05:02+09:00</video:publication_date>
@@ -940,7 +940,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/shower-room.jpg</video:thumbnail_loc>
       <video:title>動画で見るシャワールーム付きのコンテナハウス</video:title>
-      <video:description>シャワールーム付きのコンテナハウスを動画で紹介します。長野県塩尻市のグループホームに設置したシャワー付き居室と、白馬村のキャンプ場に設置したシャワー3セットのサニタリー棟の施工事例です。</video:description>
+      <video:description>シャワールーム付きのコンテナハウスを動画で紹介します。長野県塩尻市のグループホームに設置したシャワー付き居室と、白馬村のキャンプ場に設置した、シャワーを3セット備えるサニタリー棟の施工事例です。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/shower-room.mp4</video:content_loc>
       <video:duration>27</video:duration>
       <video:publication_date>2026-12-29T16:11:07+09:00</video:publication_date>
@@ -1072,7 +1072,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/research-equipment.jpg</video:thumbnail_loc>
       <video:title>動画で見る研究設備・特殊機器の収納に使うコンテナ</video:title>
-      <video:description>研究設備・特殊機器の収納に使うコンテナを動画で紹介します。ATS,Japanが神奈川県で、新品10ft海上コンテナにエアコン、電気設備、外部はしご、屋根の特殊加工を施した事例です。</video:description>
+      <video:description>研究設備・特殊機器の収納に使うコンテナを動画で紹介します。ATS,Japanが神奈川県で、新品10ft海上コンテナにエアコン、電気設備、外部はしごを取り付け、屋根に特殊加工を施した事例です。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/research-equipment.mp4</video:content_loc>
       <video:duration>27</video:duration>
       <video:publication_date>2026-12-29T16:31:52+09:00</video:publication_date>
@@ -1116,7 +1116,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/renovation.jpg</video:thumbnail_loc>
       <video:title>動画で見る既存コンテナの改装と用途変更</video:title>
-      <video:description>既存コンテナの改装と用途変更を動画で紹介します。長野県松本市で所有していた倉庫用コンテナをサロンに改修した事例と、名古屋市で既存のコンテナガレージを改装した事例です。</video:description>
+      <video:description>既存コンテナの改装と用途変更を動画で紹介します。長野県松本市で、お客様が所有していた倉庫用コンテナをサロンに改修した事例と、名古屋市で既存のコンテナガレージを改装した事例です。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/renovation.mp4</video:content_loc>
       <video:duration>27</video:duration>
       <video:publication_date>2026-12-29T16:31:52+09:00</video:publication_date>
