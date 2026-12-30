@@ -1628,4 +1628,37 @@
       <video:publication_date>2026-12-30T18:00:00+09:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://atsjapan-tv.com/container-architecture/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/container-architecture.jpg</video:thumbnail_loc>
+      <video:title>動画で見るコンテナ建築とは</video:title>
+      <video:description>コンテナ建築とは何かを動画で解説します。海上コンテナとJISコンテナの使い分け、コンテナで建物をつくるときの進め方、費用の考え方を紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/container-architecture.mp4</video:content_loc>
+      <video:duration>39</video:duration>
+      <video:publication_date>2026-12-30T18:55:33+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/farmland-container/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/farmland-container.jpg</video:thumbnail_loc>
+      <video:title>動画で見る畑や農地にコンテナを置く前の確認</video:title>
+      <video:description>畑や農地にコンテナを置く前に確認したいことを動画で解説します。自治体や土地の所有者への確認、地面・搬入経路の確認、農機具や資材の保管方法を紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/farmland-container.mp4</video:content_loc>
+      <video:duration>38</video:duration>
+      <video:publication_date>2026-12-30T18:55:33+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/container-installation-cost/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/container-installation-cost.jpg</video:thumbnail_loc>
+      <video:title>動画で見るコンテナの設置費用</video:title>
+      <video:description>コンテナの設置費用の考え方を動画で解説します。本体価格、運賃、クレーン代、地面の準備など、設置にかかる費用の内訳とお見積りに必要な情報を紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/container-installation-cost.mp4</video:content_loc>
+      <video:duration>39</video:duration>
+      <video:publication_date>2026-12-30T18:55:33+09:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
