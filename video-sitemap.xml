@@ -1595,4 +1595,37 @@
       <video:publication_date>2026-12-29T23:01:27+09:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://atsjapan-tv.com/building-confirmation/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/building-confirmation.jpg</video:thumbnail_loc>
+      <video:title>動画で見るコンテナの建築確認と建築基準法</video:title>
+      <video:description>中古コンテナハウスは建築基準法の対象になる？コンテナの建築確認が必要になる場合と、海上コンテナ・JISコンテナの違い、確認先を動画で解説します。ATS,Japanの案内をもとにまとめました。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/building-confirmation.mp4</video:content_loc>
+      <video:duration>38</video:duration>
+      <video:publication_date>2026-12-30T18:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/disaster-preparedness/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/disaster-preparedness.jpg</video:thumbnail_loc>
+      <video:title>動画で見る災害対策でコンテナを設置するときの費用</video:title>
+      <video:description>災害対策でコンテナを設置するときの費用を動画で解説します。備蓄用の倉庫に使う海上コンテナと、人が使う建物にするJISコンテナの違い、本体価格の目安、設置前の確認点を紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/disaster-preparedness.mp4</video:content_loc>
+      <video:duration>38</video:duration>
+      <video:publication_date>2026-12-30T18:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/gotokon/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/gotokon.jpg</video:thumbnail_loc>
+      <video:title>動画で見るゴトコンとは（JR貨物12ftコンテナの呼び名）</video:title>
+      <video:description>ゴトコンとは、JR貨物の輸送に使われる12フィートコンテナを指す呼び名として使われることがあります。JR貨物12ftコンテナの寸法と中古の価格（税別¥330,000〜）を動画で紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/gotokon.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-12-30T18:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
