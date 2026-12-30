@@ -412,7 +412,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/transport.jpg</video:thumbnail_loc>
       <video:title>動画で見るコンテナの運搬方法</video:title>
-      <video:description>コンテナの運搬方法を、実物写真の動画で紹介します。20ftコンテナは4tまたは7tのユニック（クレーン付きのトラック）、40ftコンテナは10t平ボディまたはトレーラーで運びます。40ftの設置にはクレーンが必要です。運搬の前に確認することも掲載しています。</video:description>
+      <video:description>コンテナの運搬方法を、実物写真の動画で紹介します。ユニック車で配送できるのは、トラックが敷地に入れ、設置場所のすぐ横に平行に停められ、上空に電線や障害物がない場合だけです。それ以外の場合は、4t平車で運び、クレーンで荷下ろしします。40ftの配送は、設置先に応じてご案内します。40ftの設置にはクレーンが必要です。運搬の前に確認することも掲載しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/transport.mp4</video:content_loc>
       <video:duration>26</video:duration>
       <video:publication_date>2026-12-26T13:30:00+09:00</video:publication_date>
@@ -621,7 +621,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/unic-rafter.jpg</video:thumbnail_loc>
       <video:title>動画で見るユニック車とラフタークレーンの違い</video:title>
-      <video:description>ユニック車とラフタークレーンの違いを、実物写真の動画で紹介します。ユニック車は、トラックにクレーンが付いた車です。ラフタークレーンは、別に手配するクレーン車で、トラックを設置場所の真横に付けられない場合などに使います。クレーンの要否を事前に確認する写真も掲載しています。</video:description>
+      <video:description>ユニック車とラフタークレーンの違いを、実物写真の動画で紹介します。ユニック車は、トラックにクレーンが付いた車です。ラフタークレーンは、別に手配するクレーン車で、ユニック車を使えない場合（設置場所のすぐ横に平行に停められない、上空に電線や障害物があるなど）に使います。クレーンの要否を事前に確認する写真も掲載しています。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/unic-rafter.mp4</video:content_loc>
       <video:duration>27</video:duration>
       <video:publication_date>2026-12-29T11:10:00+09:00</video:publication_date>
@@ -1490,7 +1490,7 @@
     <video:video>
       <video:thumbnail_loc>https://atsjapan-tv.com/media/pre-shipping-check.jpg</video:thumbnail_loc>
       <video:title>動画で見るATS,Japanが出荷前に行うコンテナの点検と整備</video:title>
-      <video:description>ATS,Japanが出荷前に行う、雨漏りや雨水の浸入の確認を動画で解説します。お渡しする中古コンテナはグレー塗装済み・雨漏りチェック済みで、観音扉は整備済みです。</video:description>
+      <video:description>ATS,Japanが出荷前に行う、雨漏りや雨水の侵入の確認を動画で解説します。お渡しする中古コンテナはグレー塗装済み・雨漏りチェック済みで、観音扉は整備済みです。</video:description>
       <video:content_loc>https://atsjapan-tv.com/media/pre-shipping-check.mp4</video:content_loc>
       <video:duration>31</video:duration>
       <video:publication_date>2026-12-29T22:30:43+09:00</video:publication_date>
