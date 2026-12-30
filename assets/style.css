@@ -688,3 +688,14 @@ main p a:not(.btn) {
 :is(h1,h2,h3,h4,h5,h6){word-break:keep-all;line-break:strict;overflow-wrap:break-word}
 :is(h1,h2,h3,h4,h5,h6) .jpl, :is(h1,h2,h3,h4,h5,h6) .jp{display:inline-block;max-width:100%;vertical-align:baseline;word-break:normal;overflow-wrap:break-word}
 /* jp-phrase-end */
+
+/* mobile-brand-start */
+@media (max-width: 480px) {
+  .hd-inner { padding-top: 10px; padding-bottom: 10px; gap: 10px; }
+  .brand { width: 100%; min-width: 0; gap: 10px; }
+  .brand-logo { width: clamp(112px, 34vw, 144px); }
+  .brand-text { padding-left: 10px; min-width: 0; }
+  .brand-title { font-size: 15px; letter-spacing: 0.02em; white-space: nowrap; }
+  .brand-sub { font-size: 12px; white-space: nowrap; }
+}
+/* mobile-brand-end */
