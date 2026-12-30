@@ -683,3 +683,8 @@ main p a:not(.btn) {
   html { scroll-behavior: auto; }
   .vcard, .vcard-thumb img, .vcard-thumb::after { transition: none; }
 }
+
+/* jp-phrase-start */
+:is(h1,h2,h3,h4,h5,h6){word-break:keep-all;line-break:strict;overflow-wrap:break-word}
+:is(h1,h2,h3,h4,h5,h6) .jpl, :is(h1,h2,h3,h4,h5,h6) .jp{display:inline-block;max-width:100%;vertical-align:baseline;word-break:normal;overflow-wrap:break-word}
+/* jp-phrase-end */
