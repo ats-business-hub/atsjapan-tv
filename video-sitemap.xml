@@ -1661,4 +1661,37 @@
       <video:publication_date>2026-12-30T18:55:33+09:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://atsjapan-tv.com/mobile-container-office/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/mobile-container-office.jpg</video:thumbnail_loc>
+      <video:title>動画で見るコンテナでつくる移動式事務所</video:title>
+      <video:description>コンテナでつくる移動式事務所を動画で解説します。分譲地や見学会場へ運んで使われている施工事例の設備と、計画時や運搬時に確認したいことを紹介します。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/mobile-container-office.mp4</video:content_loc>
+      <video:duration>39</video:duration>
+      <video:publication_date>2026-12-30T20:49:47+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/modified-container/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/modified-container.jpg</video:thumbnail_loc>
+      <video:title>動画で見る中古コンテナを改造したカスタムコンテナ</video:title>
+      <video:description>中古コンテナを改造したATS,Japanのカスタムコンテナを動画で紹介します。シャッターや設備を取り付けた20ftと40ftハイキューブの仕様例、納期、追加できる加工をまとめました。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/modified-container.mp4</video:content_loc>
+      <video:duration>38</video:duration>
+      <video:publication_date>2026-12-30T20:49:47+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/compact-container-garage/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/compact-container-garage.jpg</video:thumbnail_loc>
+      <video:title>動画で見る小型コンテナでつくるコンパクトガレージ</video:title>
+      <video:description>10ft・12ftの小型コンテナでつくるコンパクトガレージを動画で紹介します。小型コンテナの広さ、住宅敷地や狭い土地に設置した事例、サイズ選びの確認点をまとめました。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/compact-container-garage.mp4</video:content_loc>
+      <video:duration>38</video:duration>
+      <video:publication_date>2026-12-30T20:49:47+09:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
