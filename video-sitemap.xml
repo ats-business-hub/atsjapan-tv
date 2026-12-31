@@ -1694,4 +1694,48 @@
       <video:publication_date>2026-12-31T01:00:00+09:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://atsjapan-tv.com/use/animal-house/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/animal-house.jpg</video:thumbnail_loc>
+      <video:title>動画で見る動物用ハウスに使うコンテナ</video:title>
+      <video:description>動物用ハウスに使うコンテナを、図面とCGの動画で紹介します。犬舎やペットの部屋、小さな動物の飼育スペースとして使える20ftのレイアウト例と、換気や掃除のしやすさなど計画時に確認したいことをまとめました。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/animal-house.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-12-31T21:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/use/tropical-fish/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/tropical-fish.jpg</video:thumbnail_loc>
+      <video:title>動画で見る熱帯魚ハウスに使うコンテナ</video:title>
+      <video:description>熱帯魚ハウスに使うコンテナを、図面とCGの動画で紹介します。水槽ラック、水換え用のシンク、水槽や照明用の電源、日差しを抑える窓まわりを配置した20ftのレイアウト例と、水温管理や床の荷重など確認したいことをまとめました。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/tropical-fish.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-12-31T21:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/use/jet-ski-storage/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/jet-ski-storage.jpg</video:thumbnail_loc>
+      <video:title>動画で見るジェットスキー保管用のコンテナ</video:title>
+      <video:description>ジェットスキー保管用のコンテナを、図面とCGの動画で紹介します。ジェットスキーをトレーラーに載せたまま、端部の観音扉から出し入れする20ftのレイアウト例と、洗い場の水栓、換気、ライフジャケットなどのラック棚、塩分によるサビへの配慮をまとめました。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/jet-ski-storage.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-12-31T21:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/use/surf/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/surf.jpg</video:thumbnail_loc>
+      <video:title>動画で見るサーフィン用のコンテナ</video:title>
+      <video:description>サーフィン用のコンテナを、図面とCGの動画で紹介します。サーフボードの縦置き・横置きラック、ウェットスーツを干すハンガー、屋外の洗い場シャワー、ベンチと着替えスペースを配置した20ftのレイアウト例と、湿気や塩分への配慮をまとめました。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/surf.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-12-31T21:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
