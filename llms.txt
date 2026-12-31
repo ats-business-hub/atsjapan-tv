@@ -1,0 +1,45 @@
+# ATS, Japan 合同会社｜ATS,Japan TV（atsjapan-tv.com）
+
+> ATS,Japan TV（atsjapan-tv.com）は、ATS, Japan 合同会社が運営するコンテナ解説動画サイトです。新品・中古コンテナのサイズ、内部、扉の種類、色、加工、配送などを、図面とCGで構成した短い動画で紹介しています。ATS, Japan 合同会社は2011年3月に設立された合同会社です（施工実績3,000件以上）。
+
+## 会社情報
+- 会社名: ATS, Japan 合同会社（2011年3月設立、施工実績3,000件以上）
+- ヤード（見学）: 〒498-0063 愛知県弥富市東末広1-45-1（事前にご連絡のうえ、ご見学いただけます）
+- 本社: 〒455-0064 愛知県名古屋市港区本宮町2丁目48
+- 電話: フリーダイヤル 0120-355-272／052-355-9565
+- 営業時間: 10:00〜18:00（土・日・祝 定休）
+- LINE: @176jcamk（https://lin.ee/QWp9uHf）
+- 法人番号: 8180003013940
+
+## 価格の目安（税別）
+- 中古10ft（グレー塗装済み）: ¥270,000〜
+- 中古12ft（グレー塗装済み）: ¥290,000〜
+- JR貨物12ft: ¥330,000〜
+- 中古20ft（グレー塗装済み）: ¥310,000〜
+- 中古20ft シャッター付き: ¥460,000〜
+- 中古40ft（グレー塗装済み）: ¥460,000〜
+- 新品10ft: ¥448,000〜
+- 新品12ft: ¥548,000〜
+- 新品20ft: ¥398,000〜
+- 新品20ft シャッター付き: ¥530,000〜
+- 新品40ft: ¥768,000〜
+- 内外装済みのJR貨物12ft: ¥898,000〜
+- クレーン: ¥68,000〜
+- 20ftハウス: 税別¥1,850,000
+- 最新の在庫と価格は https://atsjapan-container.com/price/ で案内しています。
+
+## 主なページ
+- [トップページ](https://atsjapan-tv.com/)
+- [動画一覧](https://atsjapan-tv.com/videos/)
+- [コンテナサイズの比較](https://atsjapan-tv.com/size/)
+- [価格目安一覧](https://atsjapan-tv.com/price/)
+- [防災備蓄に使うコンテナ](https://atsjapan-tv.com/use/bousai/)
+- [災害対策でコンテナを設置するときの費用](https://atsjapan-tv.com/disaster-preparedness/)
+- [よくある質問](https://atsjapan-tv.com/faq/)
+- [運営会社](https://atsjapan-tv.com/about/)
+- 全ページの一覧: [llms-full.txt](https://atsjapan-tv.com/llms-full.txt)
+
+## 関連サイト
+- [ATS, Japan 公式サイト（コンテナハウス・加工）](https://www.ats-japan.com/)
+- [コンテナ販売（atsjapan-container.com）](https://atsjapan-container.com/)
+- [防災コンテナ・防災倉庫](https://atsjapan-bousai.com/)
