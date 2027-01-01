@@ -1,6 +1,6 @@
 
 body.vf-page [hidden] { display:none !important; }
-body.vf-page .top-strip { display:none; }
+body.vf-page .top-strip { display:block; }
 body.vf-page header.site-hd { position:relative; }
 body.vf-page header.site-hd .brand-sub { display:none; }
 body.vf-page .vf-main { padding:18px 0 32px; }
