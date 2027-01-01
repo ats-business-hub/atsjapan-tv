@@ -34,12 +34,33 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
 <link rel="stylesheet" href="/assets/layouts.css?v=20261230">
 <link rel="stylesheet" href="/assets/video-finder.css?v=56a6fa5f"><script src="/assets/video-finder.js?v=56a6fa5f" defer></script>
+<style>
+.tv-official{margin:0 0 28px}
+main .tv-official-card{position:relative;display:grid;grid-template-columns:minmax(0,1fr);overflow:hidden;background:#141820;color:#fff;border:1px solid #141820;border-radius:12px;text-decoration:none;box-shadow:0 8px 24px rgba(15,20,30,.12);transition:box-shadow .2s}
+main .tv-official-card:hover{color:#fff;text-decoration:none;box-shadow:0 12px 28px rgba(15,20,30,.2)}
+.tv-official-media{position:relative;height:132px;overflow:hidden}
+.tv-official-media img{width:100%;height:100%;object-fit:cover;object-position:center 48%;margin:0}
+.tv-official-body{min-width:0;padding:18px 16px}
+main .tv-official-body h2{margin:0 0 8px;padding:0;border:0;color:#fff;font-size:22px;line-height:1.4;font-weight:800}
+.tv-official-body p{margin:0 0 16px;color:#dce2ec;font-size:14px;line-height:1.75}
+.tv-official-btn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:10px 22px;border-radius:7px;background:var(--crimson);color:#fff;font-size:16px;font-weight:700;line-height:1.4}
+main .tv-official-card:hover .tv-official-btn{background:#a3000d}
+@media(min-width:768px){
+.tv-official-br{display:none}
+.tv-official-card{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)!important}
+.tv-official-body{padding:36px 40px;align-self:center}
+main .tv-official-body h2{font-size:32px;margin-bottom:12px}
+.tv-official-body p{font-size:16px;margin-bottom:22px}
+.tv-official-btn{display:inline-flex;min-width:220px}
+.tv-official-media{height:auto;min-height:240px}
+.tv-official-media img{position:absolute;inset:0}
+}
+</style>
 </head>
 <body class="vf-page">
 <div class="top-strip">
   <div class="wrap top-strip-inner">
     <span><b>ATS, Japan合同会社</b> <span class="hrs">｜創業2011年・施工実績3,000件以上｜図面とCGでわかるコンテナ動画解説</span></span>
-    <a href="https://www.ats-japan.com/" rel="noopener">ATS, Japan 公式サイト ↗</a>
   </div>
 </div>
 <header class="site-hd">
@@ -66,7 +87,8 @@
   </div>
 </header>
 
-<main class="content vf-main"><div class="wrap"><section class="vf-section" id="video-finder"><h1><span class="jp">動画を</span><span class="jp">探す</span></h1><form id="vf-home-search" class="vf-search" action="/videos/" method="get" role="search"><label class="vf-sr" for="vf-home-query">キーワードで動画を検索</label><input id="vf-home-query" name="q" type="search" placeholder="キーワードで検索" autocomplete="off" enterkeyhint="search" lang="ja"><button type="submit">検索</button></form><nav class="vf-cats" aria-label="動画のカテゴリー"><a class="vf-cat" href="/videos/?cat=size">サイズ</a><a class="vf-cat" href="/videos/?cat=shop">お店・飲食</a><a class="vf-cat" href="/videos/?cat=office">事務所・仕事場</a><a class="vf-cat" href="/videos/?cat=living">住まい・趣味</a><a class="vf-cat" href="/videos/?cat=storage">倉庫・ガレージ</a><a class="vf-cat" href="/videos/?cat=buy">購入・加工・運搬</a></nav></section><section class="vf-section" id="remade-videos"><h2><span class="jp">おすすめの</span><span class="jp">動画</span></h2><div class="vf-grid"><article class="vf-card" data-full-title="動画で見る事務所として使うコンテナ"><a href="/use/office/" title="動画で見る事務所として使うコンテナ"><img src="/media/optimized/office-800.webp" alt="動画で見る事務所として使うコンテナ" width="480" height="270" loading="lazy" decoding="async" srcset="/media/optimized/office-480.webp 480w, /media/optimized/office-800.webp 800w" sizes="(max-width: 760px) calc((100vw - 32px) / 2), 360px"><h3><span class="jp">事務所</span></h3></a></article>
+<main class="content vf-main"><div class="wrap"><section class="vf-section" id="video-finder"><h1><span class="jp">動画を</span><span class="jp">探す</span></h1><form id="vf-home-search" class="vf-search" action="/videos/" method="get" role="search"><label class="vf-sr" for="vf-home-query">キーワードで動画を検索</label><input id="vf-home-query" name="q" type="search" placeholder="キーワードで検索" autocomplete="off" enterkeyhint="search" lang="ja"><button type="submit">検索</button></form><nav class="vf-cats" aria-label="動画のカテゴリー"><a class="vf-cat" href="/videos/?cat=size">サイズ</a><a class="vf-cat" href="/videos/?cat=shop">お店・飲食</a><a class="vf-cat" href="/videos/?cat=office">事務所・仕事場</a><a class="vf-cat" href="/videos/?cat=living">住まい・趣味</a><a class="vf-cat" href="/videos/?cat=storage">倉庫・ガレージ</a><a class="vf-cat" href="/videos/?cat=buy">購入・加工・運搬</a></nav></section><section class="tv-official" aria-labelledby="tv-official-title"><a class="tv-official-card" href="https://www.ats-japan.com/"><div class="tv-official-body"><h2 id="tv-official-title">ATS, Japan 公式サイト</h2><p>コンテナの販売・加工・ハウス製作。<br class="tv-official-br">施工実績3,000件以上</p><span class="tv-official-btn">公式サイトを見る <span aria-hidden="true">→</span></span></div><div class="tv-official-media"><img src="./assets/hero-tv.webp" alt="シャッター付きのATS, Japanのコンテナ" width="960" height="720"></div></a></section>
+<section class="vf-section" id="remade-videos"><h2><span class="jp">おすすめの</span><span class="jp">動画</span></h2><div class="vf-grid"><article class="vf-card" data-full-title="動画で見る事務所として使うコンテナ"><a href="/use/office/" title="動画で見る事務所として使うコンテナ"><img src="/media/optimized/office-800.webp" alt="動画で見る事務所として使うコンテナ" width="480" height="270" loading="lazy" decoding="async" srcset="/media/optimized/office-480.webp 480w, /media/optimized/office-800.webp 800w" sizes="(max-width: 760px) calc((100vw - 32px) / 2), 360px"><h3><span class="jp">事務所</span></h3></a></article>
 <article class="vf-card" data-full-title="動画で見る美容室に使うコンテナハウス"><a href="/use/hair-salon/" title="動画で見る美容室に使うコンテナハウス"><img src="/media/optimized/hair-salon-800.webp" alt="動画で見る美容室に使うコンテナハウス" width="480" height="270" loading="lazy" decoding="async" srcset="/media/optimized/hair-salon-480.webp 480w, /media/optimized/hair-salon-800.webp 800w" sizes="(max-width: 760px) calc((100vw - 32px) / 2), 360px"><h3><span class="jp">美容室</span></h3></a></article>
 <article class="vf-card" data-full-title="動画で見るカフェバーに使うコンテナハウス"><a href="/use/cafe-bar/" title="動画で見るカフェバーに使うコンテナハウス"><img src="/media/optimized/cafe-bar-800.webp" alt="動画で見るカフェバーに使うコンテナハウス" width="480" height="270" loading="lazy" decoding="async" srcset="/media/optimized/cafe-bar-480.webp 480w, /media/optimized/cafe-bar-800.webp 800w" sizes="(max-width: 760px) calc((100vw - 32px) / 2), 360px"><h3><span class="jp">カフェバー</span></h3></a></article>
 <article class="vf-card" data-full-title="動画で見るバイクの保管に使うコンテナ"><a href="/use/bike/" title="動画で見るバイクの保管に使うコンテナ"><img src="/media/optimized/bike-800.webp" alt="動画で見るバイクの保管に使うコンテナ" width="480" height="270" loading="lazy" decoding="async" srcset="/media/optimized/bike-480.webp 480w, /media/optimized/bike-800.webp 800w" sizes="(max-width: 760px) calc((100vw - 32px) / 2), 360px"><h3><span class="jp">バイクガレージ</span></h3></a></article>
