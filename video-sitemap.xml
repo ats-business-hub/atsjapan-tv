@@ -1749,4 +1749,26 @@
       <video:publication_date>2027-01-01T13:30:00+09:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://atsjapan-tv.com/container-photo-check/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/pre-shipping-check.jpg</video:thumbnail_loc>
+      <video:title>動画で見るATS,Japanが出荷前に行うコンテナの点検と整備</video:title>
+      <video:description>ATS,Japanが出荷前に行う、雨漏りや雨水の侵入の確認を動画で解説します。お渡しする中古コンテナはグレー塗装済み・雨漏れチェック済みで、観音扉は整備済みです。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/pre-shipping-check.mp4</video:content_loc>
+      <video:duration>52</video:duration>
+      <video:publication_date>2026-12-31T01:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://atsjapan-tv.com/container-market/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://atsjapan-tv.com/media/price-list.jpg</video:thumbnail_loc>
+      <video:title>動画で見るコンテナの価格目安一覧（新品・中古）</video:title>
+      <video:description>新品・中古コンテナの価格目安（税別）を、図面とCGの動画で一覧にまとめて紹介します。内外装済みのJR貨物12ft、クレーン、20ftハウスの価格目安も掲載しています。</video:description>
+      <video:content_loc>https://atsjapan-tv.com/media/price-list.mp4</video:content_loc>
+      <video:duration>56</video:duration>
+      <video:publication_date>2026-12-31T01:00:00+09:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
